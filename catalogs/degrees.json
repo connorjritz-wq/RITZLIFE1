@@ -1,0 +1,23 @@
+[
+  {
+    "id": "Trade_Electrician",
+    "name": "Trade School: Electrician",
+    "years": 1,
+    "tuitionPerYear": 6000,
+    "school": "Metro Trade"
+  },
+  {
+    "id": "Associate_Business",
+    "name": "Associate: Business",
+    "years": 2,
+    "tuitionPerYear": 9000,
+    "school": "Community College"
+  },
+  {
+    "id": "Bachelor_CS",
+    "name": "Bachelor: Computer Science",
+    "years": 4,
+    "tuitionPerYear": 18000,
+    "school": "State University"
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "Constr_Electrician_Appr",
+    "title": "Apprentice Electrician",
+    "salary": 42000,
+    "ladder": [
+      {
+        "title": "Apprentice Electrician",
+        "salary": 42000
+      },
+      {
+        "title": "Journeyman Electrician",
+        "salary": 62000
+      },
+      {
+        "title": "Master Electrician",
+        "salary": 82000
+      }
+    ]
+  },
+  {
+    "id": "Rest_Host",
+    "title": "Host/Hostess",
+    "salary": 26000,
+    "ladder": [
+      {
+        "title": "Host/Hostess",
+        "salary": 26000
+      },
+      {
+        "title": "Server",
+        "salary": 32000
+      },
+      {
+        "title": "Shift Lead",
+        "salary": 38000
+      },
+      {
+        "title": "General Manager",
+        "salary": 60000
+      }
+    ]
+  },
+  {
+    "id": "Software_Junior",
+    "title": "Junior Software Dev",
+    "salary": 78000,
+    "ladder": [
+      {
+        "title": "Junior Software Dev",
+        "salary": 78000
+      },
+      {
+        "title": "Software Engineer",
+        "salary": 105000
+      },
+      {
+        "title": "Senior Engineer",
+        "salary": 140000
+      }
+    ]
+  }
+]

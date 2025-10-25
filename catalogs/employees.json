@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Engineer",
+    "title": "Engineer",
+    "baseSalary": 90000,
+    "qualityBoost": 3,
+    "capacityBoost": 0,
+    "salesBoost": 0
+  },
+  {
+    "id": "Sales",
+    "title": "Sales Rep",
+    "baseSalary": 70000,
+    "qualityBoost": 0,
+    "capacityBoost": 0,
+    "salesBoost": 5
+  },
+  {
+    "id": "Ops",
+    "title": "Operations",
+    "baseSalary": 65000,
+    "qualityBoost": 1,
+    "capacityBoost": 5,
+    "salesBoost": 0
+  },
+  {
+    "id": "HR",
+    "title": "HR",
+    "baseSalary": 60000,
+    "qualityBoost": 0,
+    "capacityBoost": 0,
+    "salesBoost": 0
+  },
+  {
+    "id": "Finance",
+    "title": "Finance",
+    "baseSalary": 80000,
+    "qualityBoost": 0,
+    "capacityBoost": 0,
+    "salesBoost": 0
+  }
+]

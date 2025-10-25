@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Construction_Services",
+    "name": "Construction Services",
+    "annualSize": 30000000
+  },
+  {
+    "id": "Restaurants",
+    "name": "Restaurants",
+    "annualSize": 50000000
+  },
+  {
+    "id": "Software",
+    "name": "Software",
+    "annualSize": 80000000
+  }
+]
